@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background: #05070b;
+  color: #f8fafc;
+}
+
+::selection {
+  background: rgba(125, 211, 252, 0.28);
+}
+
+.signal-grid {
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.055) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+
+.glass {
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.82), rgba(2, 6, 23, 0.72));
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  box-shadow: 0 20px 80px rgba(0, 0, 0, 0.26);
+}
+
+.scanner-line {
+  animation: scan 2.7s ease-in-out infinite;
+}
+
+@keyframes scan {
+  0%, 100% {
+    transform: translateY(-18px);
+    opacity: 0;
+  }
+  18%, 78% {
+    opacity: 1;
+  }
+  50% {
+    transform: translateY(146px);
+  }
+}
+
+.pulse-ring {
+  animation: pulseRing 1.9s ease-out infinite;
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.86);
+    opacity: 0.72;
+  }
+  100% {
+    transform: scale(1.32);
+    opacity: 0;
+  }
+}
